@@ -354,36 +354,49 @@ nav_exclude: true
 
 
 <!-- 06 · Acerca de Arkhe -->
-<section id="about" class="arkhe-section arkhe-about arkhe-soft"
+<section id="about"
+         class="arkhe-section arkhe-about arkhe-soft"
          aria-labelledby="arkhe-about-title">
-
   <div>
     <p class="arkhe-eyebrow">ACERCA DE ARKHE</p>
+
     <h2 id="arkhe-about-title">
-      Impulsados por la investigación. Comprometidos con el rigor metodológico.
+      Primero, la pregunta biológica.
+      Rigor computacional en cada etapa.
     </h2>
   </div>
-
   <div>
-    <h3>Fundado por Cynthia S. Cardinault, PhD</h3>
-
+    <h3>Liderazgo científico</h3>
     <p>
-      Arkhe Multiomics es una iniciativa científica fundada por
-      Cynthia S. Cardinault, PhD. Integramos experiencia en biología
-      computacional, transcriptómica, epigenómica e integración
-      multi-ómica para apoyar la investigación científica y la
-      formación especializada.
+      Fundada por Cynthia Soto-Cardinault, PhD,
+      Arkhe Multiomics es una consultoría de base
+      científica que ayuda a equipos de investigación
+      y empresas biotecnológicas a abordar preguntas
+      biológicas complejas mediante la biología
+      computacional y la multiómica.
     </p>
-
     <p>
-      A través de nuestros servicios de investigación traslacional
-      y alianzas académicas, promovemos el análisis reproducible,
-      la interpretación biológica y la transferencia de conocimiento.
+      Partimos de la comprensión de tus objetivos
+      científicos, el contexto experimental y los retos
+      del análisis de datos para diseñar estrategias
+      computacionales adaptadas a las necesidades
+      de tu investigación.
     </p>
-
+    <p>
+      Priorizamos el rigor metodológico, la
+      reproducibilidad y la interpretación biológica
+      para facilitar la toma de decisiones científicas
+      informadas y dar continuidad a tus hallazgos.
+    </p>
+    <p>
+      También ofrecemos capacitación especializada
+      para fortalecer las capacidades bioinformáticas
+      de los equipos de investigación y fomentar
+      su autonomía en el análisis de datos.
+    </p>
     <a class="arkhe-textlink"
        href="{{ '/about-founder/' | relative_url }}">
-      Conoce la trayectoria científica de nuestra fundadora →
+      Conoce la experiencia científica detrás de Arkhe →
     </a>
   </div>
 

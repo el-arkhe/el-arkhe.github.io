@@ -205,13 +205,50 @@ We help research teams transform complex biological data into meaningful scienti
     </p>
   </section>
 
-  <!-- 06 · About -->
-  <section id="about" class="arkhe-section arkhe-about arkhe-soft" aria-labelledby="arkhe-about-title">
-    <div><p class="arkhe-eyebrow">ABOUT ARKHE</p><h2 id="arkhe-about-title">Research-driven. Methodologically rigorous.</h2></div>
-    <div><h3>Founded by Cynthia S. Cardinault, PhD</h3><p>Arkhe Multiomics is a scientist-led initiative founded by Cynthia S. Cardinault, PhD. We combine expertise in computational biology, transcriptomics, epigenomics, and multiomics integration to support scientific research and specialized education.
+<!-- 06 · About -->
+<section id="about"
+         class="arkhe-section arkhe-about arkhe-soft"
+         aria-labelledby="arkhe-about-title">
+  <div>
+    <p class="arkhe-eyebrow">ABOUT ARKHE</p>
+    <h2 id="arkhe-about-title">
+      Biological questions first.
+      Computational rigor throughout.
+    </h2>
+  </div>
+  <div>
+  <h3>Scientific leadership</h3>
+  <p>
+    Founded by Cynthia Soto-Cardinault, PhD,
+    Arkhe Multiomics is a scientist-led consultancy
+    helping research teams and biotechnology companies
+    address complex biological questions through
+    computational biology and multiomics.
+  </p>
+    <p>
+      We begin by understanding your scientific objectives,
+      experimental context, and analytical challenges.
+      This allows us to develop computational strategies
+      tailored to your research needs.
+    </p>
+    <p>
+      We prioritize methodological rigor, reproducibility,
+      and biological interpretation to help you make
+      informed research decisions and build upon your
+      findings.
+    </p>
+    <p>
+      We also offer specialized training to strengthen
+      in-house bioinformatics expertise and support
+      greater analytical independence.
+    </p>
+  <a class="arkhe-textlink"
+    href="{{ '/about-founder/' | relative_url }}">
+    Discover the scientific expertise behind Arkhe →
+  </a>
+  </div>
 
-Through Translational Research and Academic Partnerships, we emphasize reproducible analysis, meaningful biological interpretation, and knowledge transfer.</p><a class="arkhe-textlink" href="{{ '/about-founder/' | relative_url }}">Explore the founder's research background →</a></div>
-  </section>
+</section>
 
   <!-- 07 · Contact -->
   <section id="contact" class="arkhe-section arkhe-contact" aria-labelledby="arkhe-contact-title">
