@@ -6,7 +6,8 @@ permalink: /es/
 description: >-
   Consultoría bioinformática, colaboraciones científicas y formación
   especializada en single-cell, transcriptómica espacial e integración
-  multi-ómica para equipos de investigación e instituciones académicas.
+  multiómica para equipos de investigación, instituciones académicas y
+  empresas de biotecnología.
 nav_exclude: true
 ---
 
@@ -39,19 +40,18 @@ nav_exclude: true
       INVESTIGACIÓN TRASLACIONAL · FORMACIÓN ACADÉMICA
     </p>
     <h1 id="arkhe-hero-title">
-      De los datos ómicos complejos al conocimiento biológico
+      Consultoría en Biología Computacional y Multiómica
     </h1>
     <p>
-      Arkhe Multiomics es una iniciativa científica fundada y dirigida
-      por Cynthia S. Cardinault, PhD. Integramos experiencia en
-      biología computacional, transcriptómica, epigenómica y análisis
-      multi-ómico para apoyar la investigación científica y la
-      formación especializada.
+      Arkhe Multiomics ofrece consultoría bioinformática dirigida por
+      científicos para instituciones de investigación y empresas de
+      biotecnología, con especialidad en análisis single-cell,
+      transcriptómica, epigenómica e integración multiómica.
     </p>
     <p>
-      A través de nuestros servicios de investigación traslacional
-      y alianzas académicas, promovemos el análisis reproducible,
-      la interpretación biológica y la transferencia de conocimiento.
+      Ayudamos a equipos de investigación a transformar datos biológicos
+      complejos en conocimiento científico relevante mediante análisis
+      reproducibles, interpretación experta y formación especializada.
     </p>
     <div class="arkhe-actions">
       <a class="arkhe-button" href="#consulting">
@@ -82,7 +82,7 @@ nav_exclude: true
       Bioinformática para equipos de investigación
     </h2>
     <p class="arkhe-section-intro">
-      Ayudamos a equipos de investigación a resolver desafíos computacionales,
+      Ayudamos a equipos de investigación académica y empresas de biotecnología a resolver desafíos computacionales,
       desarrollar autonomía técnica y avanzar en proyectos colaborativos
       mediante análisis multi-ómicos rigurosos y reproducibles.
     </p>
@@ -91,9 +91,10 @@ nav_exclude: true
         <span class="arkhe-number">01 · RESOLVER</span>
         <h3>Consultoría bioinformática</h3>
         <p>
-          Análisis especializados, resolución de problemas, desarrollo de
-          flujos de trabajo e interpretación biológica para abordar
-          desafíos específicos de investigación.
+          Proyectos de análisis con alcance definido (scRNA-seq, snRNA-seq,
+          snATAC-seq, multiome), entregados por etapas con presupuesto
+          acordado, además de resolución de problemas e interpretación
+          biológica para desafíos específicos de investigación.
         </p>
       </article>
       <article class="arkhe-card">
@@ -117,10 +118,19 @@ nav_exclude: true
     </div>
     <p class="arkhe-note">
       <strong>Nuestro valor agregado:</strong>
-      Reproducibilidad · Transferencia de conocimiento verificable ·
-      Interpretación biológica · Flujos de trabajo reutilizables ·
-      Atención en español
+      Entornos reproducibles y reejecutables · Transferencia de conocimiento verificable ·
+      Interpretación biológica · Cada resultado trazable a su fuente ·
+      Atención en español e inglés
     </p>
+    <p class="arkhe-note">
+      <strong>Servicios opcionales:</strong>
+      Sesiones de transferencia de conocimiento · Configuración en Nextflow
+      de pasos seleccionados del análisis · Shiny app acotada para explorar
+      los resultados del proyecto. El alcance se acuerda al inicio de cada proyecto.
+    </p>
+    <div class="arkhe-actions">
+      <a class="arkhe-button" href="mailto:elarkhe@gmail.com?subject=Consulta%20de%20proyecto">Conversemos sobre tu proyecto <span aria-hidden="true">↗</span></a>
+    </div>
   </section>
 
 
