@@ -20,16 +20,12 @@ permalink: /
   <!-- 01 · Hero -->
   <section class="arkhe-hero" id="home" aria-labelledby="arkhe-hero-title">
     <p class="arkhe-eyebrow">TRANSLATIONAL RESEARCH · INSTITUTIONAL EDUCATION</p>
-    <h1 id="arkhe-hero-title">From complex omics data to meaningful biological insights</h1>
+    <h1 id="arkhe-hero-title">Computational Biology & Multiomics Consulting</h1>
 <p>
-  Arkhe Multiomics is a scientist-led initiative founded by Cynthia S. Cardinault, PhD.
-  We combine expertise in computational biology, transcriptomics, epigenomics,
-  and multiomics integration to support scientific research and specialized education.
+Arkhe Multiomics provides scientist-led bioinformatics consulting for research institutions and biotechnology companies, specializing in single-cell analysis, transcriptomics, epigenomics, and multiomics integration.
 </p>
-
 <p>
-  Through Translational Research and Academic Partnerships, we emphasize
-  reproducible analysis, meaningful biological interpretation, and knowledge transfer.
+We help research teams transform complex biological data into meaningful scientific insights through reproducible analysis, expert interpretation, and specialized training.
 </p>
 
 <div class="arkhe-actions">
@@ -50,13 +46,17 @@ permalink: /
   <section id="consulting" class="arkhe-section" aria-labelledby="arkhe-consulting-title">
     <p class="arkhe-eyebrow">TRANSLATIONAL RESEARCH</p>
     <h2 id="arkhe-consulting-title">Bioinformatics for research teams</h2>
-    <p class="arkhe-section-intro">We help research teams solve computational challenges, build technical independence, and advance collaborative projects through rigorous, reproducible multiomics analysis.</p>
+    <p class="arkhe-section-intro">We help academic research teams and biotech companies solve computational challenges, build technical independence, and advance collaborative projects through rigorous, reproducible multiomics analysis.</p>
     <div class="arkhe-grid arkhe-grid-2">
-      <article class="arkhe-card"><span class="arkhe-number">01 · SOLVE</span><h3>Bioinformatics Consulting</h3><p>Targeted analysis, troubleshooting, workflow development, and biological interpretation to address a specific research challenge.</p></article>
+      <article class="arkhe-card"><span class="arkhe-number">01 · SOLVE</span><h3>Bioinformatics Consulting</h3><p>Scoped analysis projects (scRNA-seq, snRNA-seq, snATAC-seq, multiome) delivered in stages with a defined budget, plus troubleshooting and biological interpretation for a specific research challenge.</p></article>
       <article class="arkhe-card"><span class="arkhe-number">02 · BUILD CAPACITY</span><h3>Research Team Training</h3><p>Practical, project-oriented training that helps your team execute, interpret, and reproduce bioinformatics analyses independently.</p></article>
       <article class="arkhe-card"><span class="arkhe-number">03 · COLLABORATE</span><h3>Research Partnerships</h3><p>Collaborative scientific projects combining computational expertise, biological interpretation, reproducible workflows, and knowledge transfer.</p></article>
     </div>
-    <p class="arkhe-note"><strong>Our added value:</strong> Reproducibility · Verifiable knowledge transfer · Biological interpretation · Reusable workflows · Support in Spanish</p>
+    <p class="arkhe-note"><strong>Our added value:</strong> Reproducible, rerunnable environments · Verifiable knowledge transfer · Biological interpretation · Every result traceable to its source · English &amp; Spanish</p>
+    <p class="arkhe-note"><strong>Optional add-ons:</strong> Knowledge-transfer sessions · Nextflow setup for selected analysis steps · Focused Shiny app to explore project results. Scope agreed at the start of each project.</p>
+    <div class="arkhe-actions">
+      <a class="arkhe-button" href="mailto:elarkhe@gmail.com?subject=Project%20inquiry">Discuss your project <span aria-hidden="true">↗</span></a>
+    </div>
   </section>
 
   <!-- 03 · Arkhe Institutional: two commercial products -->
