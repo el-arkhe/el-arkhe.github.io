@@ -36,9 +36,34 @@ We help research teams transform complex biological data into meaningful scienti
     Academic Partnerships <span aria-hidden="true">↗</span>
   </a>
 </div>
-    <p>Tell us about your research, bioinformatics, or academic training needs.<br> We'll explore how Arkhe can support your goals.</p>
+    <p>
+      Tell us about your research, bioinformatics, or academic training needs.<br> We'll explore how Arkhe can support your goals.
+    </p>
+    <button type="button"
+            class="arkhe-button arkhe-booking-btn"
+            data-cal-link="arkhe-multiomics/research-meeting"
+            data-cal-namespace="research-meeting"
+            data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>  
+      <svg class="arkhe-booking-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true">
+        <rect x="3" y="5" width="18" height="16" rx="2"/>
+        <path d="M16 3v4M8 3v4M3 10h18"/>
+        <path d="M8 14h2M14 14h2M8 17h2M14 17h2"/>
+      </svg>
+      Schedule an introductory meeting →
+    </button>  
+    <p class="arkhe-booking-note">
+      30 minutes · Online · No cost
+    </p>
     <a class="arkhe-textlink" href="mailto:elarkhe@gmail.com?subject=Contact%20inquiry">
-      Contact Arkhe →
+      Email Arkhe →
     </a>
   </section>
 

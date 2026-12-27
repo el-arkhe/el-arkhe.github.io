@@ -52,3 +52,20 @@
   font-size: .85rem;
   color: var(--arkhe-muted);
 }
+
+/* Calendar icon */
+
+.arkhe-booking-btn .arkhe-booking-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--arkhe-teal);
+}
+
+.arkhe-home.arkhe-v2 .arkhe-booking-btn {
+  gap: 10px;
+}
+
+.arkhe-booking-btn:hover .arkhe-booking-icon {
+  color: var(--arkhe-ink);
+}
