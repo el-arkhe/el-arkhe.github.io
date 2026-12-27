@@ -261,3 +261,6 @@ We help research teams transform complex biological data into meaningful scienti
 
   <footer class="arkhe-footer"><span>© 2026 Arkhe Multiomics</span><span>Founded by Cynthia S. Cardinault, PhD</span></footer>
 </div>
+
+{% include cal-embed.html %}
+
