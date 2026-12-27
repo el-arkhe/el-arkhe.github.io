@@ -21,21 +21,20 @@ permalink: /
   <section class="arkhe-hero" id="home" aria-labelledby="arkhe-hero-title">
     <p class="arkhe-eyebrow">TRANSLATIONAL RESEARCH · INSTITUTIONAL EDUCATION</p>
     <h1 id="arkhe-hero-title">Computational Biology & Multiomics Consulting</h1>
-<p>
-Arkhe Multiomics provides scientist-led bioinformatics consulting for research institutions and biotechnology companies, specializing in single-cell analysis, transcriptomics, epigenomics, and multiomics integration.
-</p>
-<p>
-We help research teams transform complex biological data into meaningful scientific insights through reproducible analysis, expert interpretation, and specialized training.
-</p>
-
-<div class="arkhe-actions">
-  <a class="arkhe-button" href="#consulting">
-    Explore Research Services <span aria-hidden="true">↗</span>
-  </a>
-  <a class="arkhe-button arkhe-button-pink" href="#institutional">
-    Academic Partnerships <span aria-hidden="true">↗</span>
-  </a>
-</div>
+    <p>
+    Arkhe Multiomics provides scientist-led bioinformatics consulting for research institutions and biotechnology companies, specializing in single-cell analysis, transcriptomics, epigenomics, and multiomics integration.
+    </p>
+    <p>
+    We help research teams transform complex biological data into meaningful scientific insights through reproducible analysis, expert interpretation, and specialized training.
+    </p>
+    <div class="arkhe-actions">
+      <a class="arkhe-button" href="#consulting">
+        Explore Research Services <span aria-hidden="true">↗</span>
+      </a>
+      <a class="arkhe-button arkhe-button-pink" href="#institutional">
+        Academic Partnerships <span aria-hidden="true">↗</span>
+      </a>
+    </div>
     <p>
       Tell us about your research, bioinformatics, or academic training needs.<br> We'll explore how Arkhe can support your goals.
     </p>
@@ -58,7 +57,7 @@ We help research teams transform complex biological data into meaningful scienti
         <path d="M8 14h2M14 14h2M8 17h2M14 17h2"/>
       </svg>
       Schedule an introductory meeting →
-    </button>  
+    </button> 
     <p class="arkhe-booking-note">
       30 minutes · Online · No cost
     </p>

@@ -69,10 +69,29 @@ nav_exclude: true
       de análisis bioinformático o formación académica.
       Exploraremos cómo Arkhe puede contribuir a tus objetivos.
     </p>
-        <a class="arkhe-textlink"
-       href="mailto:elarkhe@gmail.com?subject=Consulta%20Arkhe%20Multiomics">
-      Contactar a Arkhe →
-    </a>
+<button type="button"
+        class="arkhe-button arkhe-booking-btn"
+        data-cal-link="arkhe-multiomics/reunion-exploratoria"
+        data-cal-namespace="reunion-exploratoria"
+        data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"false"}'>
+      <svg class="arkhe-booking-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true">
+        <rect x="3" y="5" width="18" height="16" rx="2"/>
+        <path d="M16 3v4M8 3v4M3 10h18"/>
+        <path d="M8 14h2M14 14h2M8 17h2M14 17h2"/>
+      </svg>
+      Agenda una reunión inicial →
+    </button>
+    <p class="arkhe-booking-note">
+      30 minutos · En línea · Sin costo
+    </p>
   </section>
 
 <!-- 02 · Investigación traslacional: tres servicios -->
@@ -436,4 +455,6 @@ nav_exclude: true
   </footer>
 
 </div>
+
+{% include cal-embed-sp.html %}
 
