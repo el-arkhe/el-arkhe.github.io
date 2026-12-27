@@ -28,3 +28,27 @@
   .arkhe-v2 .arkhe-section-intro { font-size:1rem; }
   .arkhe-v2 .arkhe-programs { margin-top:34px; }
 }
+
+/* Consulting — Calendar booking CTA */
+
+.arkhe-home.arkhe-v2 .arkhe-button.arkhe-booking-btn {
+  appearance: none;
+  background: transparent;
+  border: 1.5px solid var(--arkhe-teal);
+  color: var(--arkhe-ink);
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  transition: background-color .2s, color .2s;
+}
+
+.arkhe-home.arkhe-v2 .arkhe-button.arkhe-booking-btn:hover {
+  background: var(--arkhe-teal);
+  color: var(--arkhe-ink);
+}
+
+.arkhe-v2 .arkhe-booking-note {
+  margin: 8px 0 0;
+  font-size: .85rem;
+  color: var(--arkhe-muted);
+}
