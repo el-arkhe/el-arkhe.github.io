@@ -62,7 +62,7 @@ permalink: /
       30 minutes · Online · No cost
     </p>
     <a class="arkhe-textlink" href="mailto:elarkhe@gmail.com?subject=Contact%20inquiry">
-      Email Arkhe →
+      If you prefer to email Arkhe →
     </a>
   </section>
 

@@ -92,6 +92,9 @@ nav_exclude: true
     <p class="arkhe-booking-note">
       30 minutos · En línea · Sin costo
     </p>
+        <a class="arkhe-textlink" href="mailto:elarkhe@gmail.com?subject=Contact%20inquiry">
+      Si prefieres escriíbenos →
+    </a>
   </section>
 
 <!-- 02 · Investigación traslacional: tres servicios -->
